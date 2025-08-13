@@ -1,0 +1,15 @@
+{
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["src/*"],
+			"@components/*": ["src/common/components/*"],
+			"@utils/*": ["src/common/utils/*"],
+			"@assets/*": ["src/assets/*"],
+			"@hooks/*": ["src/common/hooks/*"],
+			"@modules/*": ["src/modules/*"],
+			"@constant/*": ["src/common/constant/*"]
+		}
+	},
+	"exclude": ["node_modules"]
+}
