@@ -1,5 +1,6 @@
 import { BackgroundImage, Box, Flex } from "@mantine/core";
 import Form from "./form/Form";
+import React from "react";
 
 export default function Index() {
 	return (

@@ -6,7 +6,7 @@ import { Box, Button, Flex, Grid, Image, SegmentedControl, Stack, Text } from "@
 import { useForm } from "@mantine/form";
 import { useTranslation } from "react-i18next";
 import { generateSelfRegistrationRequest } from "../helpers/request";
-import { useEffect } from "react";
+import React, { useEffect } from "react";
 import { calculateDetailedAge } from "@utils";
 import { DISTRICT_LIST } from "@constant";
 import SelectForm from "@components/form-builders/SelectForm";
@@ -15,7 +15,7 @@ const FORM_FIELD_INFO = [
 	{
 		label: "Appointment",
 		description:
-			"It is a long established fact that a reader will be distracted by the readable content of a page when",
+			"Select the appointment date from the calendar. On this date the patient will meet the doctor.",
 	},
 	{
 		label: "Patient",
@@ -86,6 +86,7 @@ export default function Form() {
 	};
 
 	return (
+		<>
 		<Flex w="1000px" mx="auto" gap="sm">
 			<Box bg="white" p="24px" style={{ borderRadius: "12px" }}>
 				<form onSubmit={form.onSubmit(handleSubmit)}>
@@ -288,5 +289,6 @@ export default function Form() {
 				</Stack>
 			</Box>
 		</Flex>
+		</>
 	);
 }
